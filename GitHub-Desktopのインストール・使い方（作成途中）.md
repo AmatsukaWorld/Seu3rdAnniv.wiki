@@ -36,4 +36,26 @@ Sighn in to Github.comからログイン
 ![GitHubDT-006](https://user-images.githubusercontent.com/26629755/216076727-79c5e690-e650-4f57-af99-28bb278833fb.png)
 
 フォルダを選んで「Clone」を押してこんな画面になれば完了。
+
 ![GitHubDT-007](https://user-images.githubusercontent.com/26629755/216077815-ce1ce9f1-42c1-4760-9466-58ea2667a339.png)
+
+# 基本的な作業の流れ
+
+## 作業開始時
+画面右上の「Fetch origin」を押す。これを必ずやる。
+※「origin」はリモートリポジトリ（オンライン上のファイル）
+※「Fetch」は更新を確認すること
+→「Fetch origin」はリモートのファイルに更新があるか確認するよ～ってこと
+
+![GitHubDT-007](https://user-images.githubusercontent.com/26629755/216077815-ce1ce9f1-42c1-4760-9466-58ea2667a339.png)
+
+「Fetch origin」のまま変わらなければ、何も更新はなかったということ。
+しかし、下のように「Pull origin」が表示された場合はそれを押す。
+これにより、リモートの情報をローカルにダウンロードし、反映させる
+（ローカルのファイルの中身も勝手に更新される）
+
+![GitHubDT-008](https://user-images.githubusercontent.com/26629755/216080145-e720c3ff-0691-422d-b466-c7701fcd0c56.png)
+
+右上が「Fetch origin」になったことを確認したら、
+
+## 作業中
