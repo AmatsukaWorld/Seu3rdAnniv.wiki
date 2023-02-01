@@ -57,5 +57,6 @@ Sighn in to Github.comからログイン
 ![GitHubDT-008](https://user-images.githubusercontent.com/26629755/216080145-e720c3ff-0691-422d-b466-c7701fcd0c56.png)
 
 右上が「Fetch origin」になったことを確認したら、
+（作成中・このさきを間違えると面倒なので完成するまではやらないこと）
 
 ## 作業中
