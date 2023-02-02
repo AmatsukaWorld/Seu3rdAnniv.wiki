@@ -88,8 +88,11 @@ Create branchを押す。
 
 ![ss-009](https://user-images.githubusercontent.com/26629755/216102401-b5be9424-4b33-4f1a-89ce-b3eb4b73f240.png)
 
-※もし、新しく作業する前にブランチを作成するとこのような画面になるので、
-「Bring my changes~」を選んでからCreate branchを押せば変更内容を保持できる。「Leave～」を選んだ場合は変更が破棄される（最新のmainブランチの内容のみが引き継がれる）
+Create branchを押す。
+
+※画像は、新しく作業する前にブランチを作成したときのもの。変更がなければ選択肢は表示されないのでそのままCreate branch。
+
+変更がある場合は、「Bring my changes~」を選んでからCreate branchを押せば変更内容を保持できる。「Leave～」を選んだ場合は変更が破棄される（最新のmainブランチの内容のみが引き継がれる）
 
 ※ブランチを変更するときも「Bring my changes~」を選んでから切り替えれば変更を保持してブランチを切り替えられる。
 
