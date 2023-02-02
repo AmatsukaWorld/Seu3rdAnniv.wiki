@@ -33,11 +33,9 @@ Sighn in to Github.comからログイン
 
 Code→OpenWithGitHubDesktopをクリック
 
-![GitHubDT-002](https://user-images.githubusercontent.com/26629755/216074102-14d2e680-118c-4b50-8933-a4f9dd0c41d4.png)
+「GitHub～で開く」がでたら押してGitHubDesktopを起動
 
-こんな感じのがでたら「GitHub～で開く」を押すとGitHubDesktopが起動
-
-起動しない場合はここを参照してから戻ってくれば同じ画面になります。
+起動しない場合は[ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#codeopenwithgithubdesktop%E3%81%A7%E8%B5%B7%E5%8B%95%E3%81%97%E3%81%AA%E3%81%84%E5%A0%B4%E5%90%88)を参照してから戻ってくれば同じ画面になります。
 
 ![GitHubDT-006](https://user-images.githubusercontent.com/26629755/216076727-79c5e690-e650-4f57-af99-28bb278833fb.png)
 
@@ -49,7 +47,7 @@ Code→OpenWithGitHubDesktopをクリック
 
 ![GitHubDT-007](https://user-images.githubusercontent.com/26629755/216077815-ce1ce9f1-42c1-4760-9466-58ea2667a339.png)
 
-フォルダを選んで「Clone」を押してこの画面になれば完了。
+フォルダを選んで「Clone」を押してこの画面になれば完了。ここまできたら、[基本的な作業の流れ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%9C%E6%A5%AD%E3%81%AE%E6%B5%81%E3%82%8C)に進んでください
 
 ### Code→OpenWithGitHubDesktopで起動しない場合
 次のURLをコピー
@@ -68,7 +66,7 @@ GitHubDesktopを開く
 
 「GitHub.com」「GitHub Enterprise」「URL」のうち、「URL」を選んで上の入力欄にコピーしたURLを入力する。
 
-Choose…のところと同じ画面になるのでここをクリックして戻って実行していってください。
+Choose…のところと同じ画面になるので[ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%B4%90%E3%81%A5%E3%81%91)をクリックして戻って実行していってください。
 
 
 # 基本的な作業の流れ
