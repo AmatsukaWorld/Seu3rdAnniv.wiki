@@ -68,6 +68,11 @@ GitHubDesktopを開く
 
 Choose…のところと同じ画面になるので[ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%B4%90%E3%81%A5%E3%81%91)をクリックして戻って実行していってください。
 
+それも無理なら、「GitHub.com」を押す
+
+![ss-add005](https://user-images.githubusercontent.com/26629755/216221717-21600f88-1f21-4f84-99b1-0f21ab388c37.png)
+
+ログインしていればこんな画面が出て選べると思うので「AmatsukaWorld」の「AmatsukaWorld/Seu3rdAnniv」をクリックして、画面は違いますが下の「Choose…」を選んでやることは[ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%B4%90%E3%81%A5%E3%81%91)に戻ってやる手順と同じです
 
 # 基本的な作業の流れ
 
