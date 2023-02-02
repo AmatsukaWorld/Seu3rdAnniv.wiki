@@ -19,7 +19,7 @@ Sighn in to Github.comからログイン
 
 ![GitHubDT-003](https://user-images.githubusercontent.com/26629755/216075161-ae26ea04-be84-4a64-8a8e-47c7606ed8c6.png)
 
-この画面出たら何もせず閉じる
+この画面出たら何もせずアプリを閉じる
 
 ![GitHubDT-004](https://user-images.githubusercontent.com/26629755/216076013-17c4cf20-6eef-4cb1-8332-b0320fe61d13.png)
 
