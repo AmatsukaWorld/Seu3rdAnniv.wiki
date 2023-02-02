@@ -82,7 +82,7 @@ mainなのを確認したら「New branch」（Pull requestsの文字のすぐ�
 ![ss-008](https://user-images.githubusercontent.com/26629755/216102175-35f3eaba-b411-4158-a934-2a08a382df1b.png)
 
 新しい作業用ブランチ（別の保存場所みたいなもの）を作成する。Nameを入力
-（英数字のみ。作業内容を入れるか、わからなければ「yukuduri-dev-230202」のように名前や日付を入れてみる。）
+（英数字のみ。作業内容を入れるか、わからなければ「yukuduri-dev-230202」のように名前や日付を入れてみる。devは"develop"の略、開発の意味）
 
 Create branchを押す。
 
