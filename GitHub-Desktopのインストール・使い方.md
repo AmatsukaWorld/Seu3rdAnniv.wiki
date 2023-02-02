@@ -29,7 +29,9 @@ Sighn in to Github.comからログイン
 
 ![GitHubDT-005](https://user-images.githubusercontent.com/26629755/216076233-f72a503b-71b1-43ff-b567-5dc92f8d36ca.png)
 
-「Choose…」から同期させるローカルのフォルダを選択
+![GitHubDT-002](https://user-images.githubusercontent.com/26629755/216074102-14d2e680-118c-4b50-8933-a4f9dd0c41d4.png)こんな感じのがでたら「GitHub～で開く」
+
+GitHubDesktopが起動し次のような画面になるので「Choose…」から同期させるローカルのフォルダを選択
 
 ※空のフォルダしか選択できません。
 
