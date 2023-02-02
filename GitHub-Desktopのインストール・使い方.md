@@ -37,6 +37,8 @@ Code→OpenWithGitHubDesktopをクリック
 
 こんな感じのがでたら「GitHub～で開く」を押すとGitHubDesktopが起動
 
+起動しない場合はここを参照してから戻ってくれば同じ画面になります。
+
 ![GitHubDT-006](https://user-images.githubusercontent.com/26629755/216076727-79c5e690-e650-4f57-af99-28bb278833fb.png)
 
 「Choose…」から同期させるローカルのフォルダを選択
@@ -48,6 +50,26 @@ Code→OpenWithGitHubDesktopをクリック
 ![GitHubDT-007](https://user-images.githubusercontent.com/26629755/216077815-ce1ce9f1-42c1-4760-9466-58ea2667a339.png)
 
 フォルダを選んで「Clone」を押してこの画面になれば完了。
+
+### Code→OpenWithGitHubDesktopで起動しない場合
+次のURLをコピー
+
+```
+https://github.com/AmatsukaWorld/Seu3rdAnniv.git
+```
+
+GitHubDesktopを開く
+
+![ss-add002](https://user-images.githubusercontent.com/26629755/216219500-9ecda87c-faca-4706-89d1-5672843d5159.png)
+
+左上のFile→Clone repository
+
+![ss-add003](https://user-images.githubusercontent.com/26629755/216219608-55f62902-f04c-452c-84a8-9ff8a879b7db.png)
+
+「GitHub.com」「GitHub Enterprise」「URL」のうち、「URL」を選んで上の入力欄にコピーしたURLを入力する。
+
+Choose…のところと同じ画面になるのでここをクリックして戻って実行していってください。
+
 
 # 基本的な作業の流れ
 
