@@ -1,3 +1,5 @@
+# Git解説まとめ
+## Gitの基本
 - Gitとはそもそも何か
   - [Gitを使ったバージョン管理｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/intro/01/ "Gitを使ったバージョン管理｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
 
@@ -14,12 +16,40 @@
 - クローン
   - [ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%B4%90%E3%81%A5%E3%81%91)で「ローカル環境への紐づけ」と称してやっているのが「クローン」です。
   - [リモートリポジトリをクローンする｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/intro/10/ "リモートリポジトリをクローンする｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+- プル：リモートの内容をローカルに反映する
+  - [リモートリポジトリからプルする｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/intro/11/ "リモートリポジトリからプルする｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+- マージ：変更内容（コミット）を統合
+  - 複数人で開発を行った場合、例えば同時に2人が作業していると2人の変更内容を統合（マージ）する必要があります。
+  - [変更履歴のマージ｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/intro/17/ "変更履歴のマージ｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+- コンフリクト（競合）
+  - マージの際、通常は自動で統合されますが、2人が同じ箇所を変更していると競合（コンフリクト）が発生します。
+  - [競合の解決｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/intro/18/ "競合の解決｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+
+## Gitをもっと便利に使う
+上記のように、1つのブランチのみで作業をしていると、コンフリクトしたときなどに作業が面倒です。
+ブランチとプルリクエストを用いてもっとラクに管理できます。
+
+### ブランチによる運用
+作業用のブランチを個別に切ってもらうようお願いしていますが、ここではブランチについて一通り学びます。
+- [ブランチとは｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/stepup/01/ "ブランチとは｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+- [ブランチの運用｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/stepup/02/ "ブランチの運用｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+
+### ブランチの切り替え：GitHubDesktopでは、「Switch branch」がこれに相当します。
+[ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E4%BD%9C%E6%A5%AD%E9%96%8B%E5%A7%8B%E6%99%82)の作業開始時の最後の方で言っている、「Bring my changes~」は以下ページでの「stash」に変更内容を保持してブランチを切り替えてからまた戻してくれます。
+- [ブランチの切り替え｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/stepup/03/ "ブランチの切り替え｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+
+### ブランチの統合
+分岐させたブランチを分岐元のブランチに統合（マージ）します。後述のプルリクエストを用いた運用では、「プルリクエスト作成者」ではなく、「レビュー担当者」がやります。
+- [ブランチの統合｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/stepup/04/ "ブランチの統合｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+
+### ブランチの運用
+今回は、作業のたびに「main」ブランチから分岐させ、機能の追加などを行ってから、「プルリクエスト」後に「main」へマージさせる運用です。
+- [トピックブランチと統合ブランチでの運用例｜サル先生のGit入門【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/stepup/05/ "トピックブランチと統合ブランチでの運用例｜サル先生のGit入門【プロジェクト管理ツールBacklog】")
+
+複数ブランチ運用時でのプルとプッシュ
+
+- フェッチ
+  - Git用語的には「プル＝フェッチ+マージ」ですが、GitHubDesktopでは先に一度フェッチを行い更新があるか確認してから「プル」を行う必要があります。
   - 
   - 
   - 
