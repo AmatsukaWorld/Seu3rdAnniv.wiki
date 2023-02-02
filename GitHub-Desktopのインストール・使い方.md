@@ -88,7 +88,7 @@ Create branchを押す。
 
 ![ss-009](https://user-images.githubusercontent.com/26629755/216102401-b5be9424-4b33-4f1a-89ce-b3eb4b73f240.png)
 
-Switch branchを押す。
+Switch branchを押してブランチを今作ったものに切り替える。
 
 ※画像は、新しく作業する前にブランチを作成したときのもの。変更がなければ選択肢は表示されないのでそのままCreate branch。
 
