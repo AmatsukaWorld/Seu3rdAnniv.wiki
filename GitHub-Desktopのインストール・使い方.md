@@ -25,7 +25,7 @@ Sighn in to Github.comからログイン
 
 
 ## ローカル環境への紐づけ
-ブラウザに戻り、[このリンク](https://github.com/AmatsukaWorld/Seu3rdAnniv)を開き、Code→OpenWithGitHubDesktop
+ブラウザに戻り、[リポジトリのページ](https://github.com/AmatsukaWorld/Seu3rdAnniv)を開き、Code→OpenWithGitHubDesktop
 
 ![GitHubDT-005](https://user-images.githubusercontent.com/26629755/216076233-f72a503b-71b1-43ff-b567-5dc92f8d36ca.png)
 
