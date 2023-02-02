@@ -75,6 +75,9 @@ Choose…のところと同じ画面になるので[ここ](https://github.com/A
 ログインしていればこんな画面が出て選べると思うので「AmatsukaWorld」の「AmatsukaWorld/Seu3rdAnniv」をクリックして、画面は違いますが下の「Choose…」を選んでやることは[ここ](https://github.com/AmatsukaWorld/Seu3rdAnniv/wiki/GitHub-Desktop%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%83%BB%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%B4%90%E3%81%A5%E3%81%91)に戻ってやる手順と同じです
 
 # 基本的な作業の流れ
+※「Authentication Failed」というエラーで、「Username」「Password」の入力欄が出ていて進めない場合はGitHubのユーザー名とパスワードでログインしてください
+
+このリポジトリは、[AmatsukaWorldのOrganization](https://github.com/AmatsukaWorld)に所属しているメンバーしか編集できないため、ログインが求められています。
 
 ## 作業開始時
 ![GitHubDT-007](https://user-images.githubusercontent.com/26629755/216077815-ce1ce9f1-42c1-4760-9466-58ea2667a339.png)
