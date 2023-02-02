@@ -72,12 +72,12 @@ GitHubDesktopの画面右上の「Fetch origin」を押す。これを必ずや�
 
 右上が「Fetch origin」になったことを確認したら、
 「Current branch」（Fetch originの左）をクリック
-→mainにチェックが入ってるのを確認する
-（入っていなければ「main」にチェック入れる）
 
 ![ss-007](https://user-images.githubusercontent.com/26629755/216102140-559feef8-53b3-496f-87ad-c6dd872b2435.png)
 
-mainなのを確認して「New branch」（Pull requestsの文字のすぐ下、Filter…とある入力欄の右）を押す
+mainにチェックが入ってるのを確認する（入っていなければ「main」にチェック入れる）
+
+mainなのを確認したら「New branch」（Pull requestsの文字のすぐ下、Filter…とある入力欄の右）を押す
 
 ![ss-008](https://user-images.githubusercontent.com/26629755/216102175-35f3eaba-b411-4158-a934-2a08a382df1b.png)
 
